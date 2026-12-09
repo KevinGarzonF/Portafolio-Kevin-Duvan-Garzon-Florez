@@ -1,0 +1,115 @@
+:root {
+
+  --morado: #6a2c91;
+  --morado-claro: #f3ebf9;
+  --morado-oscuro: #4b1f68;
+  --blanco: #ffffff;
+  --negro: #222222;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  color: var(--negro);
+}
+
+
+.text-morado { color: var(--morado) !important; }
+.text-blanco { color: var(--blanco) !important; }
+.bg-morado { background-color: var(--morado) !important; }
+.bg-morado-claro { background-color: var(--morado-claro) !important; }
+.bg-blanco { background-color: var(--blanco) !important; }
+
+
+.navbar.bg-morado {
+  background-color: var(--morado) !important;
+}
+
+.navbar .navbar-brand {
+  color: var(--blanco) !important;
+  font-size: 1.4rem;
+}
+
+.navbar .nav-link {
+  color: var(--blanco) !important;
+  font-weight: 500;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+  color: var(--morado-claro) !important; 
+}
+
+
+
+.navbar-dark .navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+/* boton */
+.btn-morado {
+  background-color: var(--morado);
+  color: var(--blanco);
+  border: 2px solid var(--morado);
+}
+.btn-morado:hover {
+  background-color: var(--morado-oscuro);
+  border-color: var(--morado-oscuro);
+  color: var(--blanco);
+}
+
+.btn-outline-morado {
+  color: var(--morado);
+  border: 2px solid var(--morado);
+}
+.btn-outline-morado:hover {
+  background-color: var(--morado);
+  color: var(--blanco);
+}
+
+.sobreMi {
+  background: linear-gradient(180deg, var(--blanco) 0%, var(--morado-claro) 100%);
+}
+.sobreMi-img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border: 5px solid var(--morado);
+}
+
+
+.card {
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 .8rem 1.5rem rgba(106, 44, 145, .2) !important;
+}
+
+
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity .6s ease, transform .6s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+
+.recuadro-morado {
+  background-color: var(--morado);
+  color: var(--blanco);
+  padding: 2rem; 
+  border-radius: 15px; 
+  margin-top: 1rem;
+}
+
+.icono-red {
+  font-size: 3.5rem; 
+  transition: transform 0.3s ease, color 0.3s ease;
+  text-decoration: none;
+  display: inline-block; 
+}
+
